@@ -1,0 +1,27 @@
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+div{
+    position: absolute;
+    background-color: aqua;
+    border: 10px solid;
+    border-color: red;
+    width: 300px;
+    height: 300px;
+    margin: 10px;
+    padding-left: 10px;
+    
+}
+p{
+    border: 2px solid;
+    border-color: black;
+    position: absolute;
+    right:75px;
+    top: 10px;
+    left: 75px;
+    bottom: 50px;
+    padding: 8%;
+} */
